@@ -81,7 +81,7 @@ def interactive_plot(data, muscle_name, ws, labels):
         if force_exit:
             break
         label = str(labels[col]).strip()
-        if label not in ['Left Adductor Hallucis', 'Right Adductor Hallucis' , 'Left Abductor Hallucis', 'Right Abductor Hallucis', 'Left AH']:
+        if label not in ['Left Adductor Hallucis', 'Right Adductor Hallucis' , 'Left Abductor Hallucis', 'Right Abductor Hallucis', 'Left AH', "Right AH"]:
             print(f"⏩ 跳過欄位 {col+1}，標籤為: '{label}'")
             continue
 
@@ -331,7 +331,7 @@ def compact_columns(data_rows):
     return compacted_rows
 
 def export_filtered_foot_data(excel_path):
-    save_dir = r"./export_data/"
+    save_dir = r"./exported_foot_data/"
     os.makedirs(save_dir, exist_ok=True)
     print(f"📁 確保目標資料夾存在：{save_dir}")
 

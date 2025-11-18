@@ -81,7 +81,7 @@ def interactive_plot(data, muscle_name, ws, labels):
         if force_exit:
             break
         label = str(labels[col]).strip()
-        if label not in ['Left Adductor Hallucis', 'Right Adductor Hallucis' , 'Left Abductor Hallucis', 'Right Abductor Hallucis', 'Left AH']:
+        if label not in ['Left Adductor Hallucis', 'Right Adductor Hallucis' , 'Left Abductor Hallucis', 'Right Abductor Hallucis', 'Left AH', "Right AH"]:
             print(f"⏩ 跳過欄位 {col+1}，標籤為: '{label}'")
             continue
 
