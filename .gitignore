@@ -15,3 +15,5 @@ time detect.png
 project images.zip
 project images/
 tools/
+interact_csv.py
+patient_analysis.py
